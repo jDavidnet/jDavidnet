@@ -1,6 +1,6 @@
 Principal software consultant in San Francisco. I build AI-accelerated engineering workflows and agent harnesses, and make DIY engineering videos as [Astro Atomica](https://github.com/Astro-Atomica).
 
-[YouTube](https://www.youtube.com/@AstroAtomica) · [X](https://x.com/JustinDKruger) · [Medium](https://medium.com/@jdavidnet)
+[YouTube](https://www.youtube.com/@AstroAtomica) · [LinkedIn](https://www.linkedin.com/in/jdavid/) · [X](https://x.com/JustinDKruger) · [Medium](https://medium.com/@jdavidnet)
 
 ## Current Projects
 
