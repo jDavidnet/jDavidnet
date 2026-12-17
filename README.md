@@ -2,19 +2,19 @@ Principal software consultant in San Francisco. I build AI-accelerated engineeri
 
 [YouTube](https://www.youtube.com/@AstroAtomica) · [LinkedIn](https://www.linkedin.com/in/jdavid/) · [X](https://x.com/JustinDKruger) · [Medium](https://medium.com/@jdavidnet)
 
-## Current Projects
+## Engineering
 
 - **[Agentic Project Template](https://github.com/Astro-Atomica/agentic-project-template)** — A reusable project harness for human-and-agent software work, in any language
-- **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app ([support and release notes](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public))
-- **[AI Revenue Tax](https://github.com/jDavidnet/AI-Tax-Revenue-Tax)** — A plan to tax AI, automation and outsourcing with a corporate revenue tax, state by state and then nationally
-
-## Guides
-
-- **[dBpoweramp Naming Help](https://github.com/jDavidnet/dBpoweramp-naming-help)** — A guide and tools for dBpoweramp's dynamic naming
 - **[Machine Learning Starter Kit](https://github.com/jDavidnet/Machine-Learning-Starter-Kit)** — Resources and guides for getting started with machine learning in Python
 
-## Older Work
+## Earlier Engineering
 
 - **[Tapestry](https://github.com/jDavidnet/tapestry)** — Browser history meets Open Graph tags and Pinterest
 - **[video.js Plugins](https://github.com/jDavidnet/video-js-plugins)** — Extra plugins for video.js developers
 - **[Stargazer](https://github.com/jDavidnet/stargazer)** — A VR and Leap Motion project
+
+## Personal Projects
+
+- **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app ([support and release notes](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public))
+- **[AI Revenue Tax](https://github.com/jDavidnet/AI-Tax-Revenue-Tax)** — A plan to tax AI, automation and outsourcing with a corporate revenue tax, state by state and then nationally
+- **[dBpoweramp Naming Help](https://github.com/jDavidnet/dBpoweramp-naming-help)** — A guide and tools for dBpoweramp's dynamic naming
