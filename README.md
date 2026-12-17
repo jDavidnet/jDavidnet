@@ -6,6 +6,7 @@ Principal software consultant in San Francisco. I build AI-accelerated engineeri
 
 - **[Agentic Project Template](https://github.com/Astro-Atomica/agentic-project-template)** — A reusable project harness for human-and-agent software work, in any language
 - **[Machine Learning Starter Kit](https://github.com/jDavidnet/Machine-Learning-Starter-Kit)** — Resources and guides for getting started with machine learning in Python
+- **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app ([support and release notes](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public))
 
 ## Earlier Engineering
 
@@ -15,6 +16,5 @@ Principal software consultant in San Francisco. I build AI-accelerated engineeri
 
 ## Personal Projects
 
-- **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app ([support and release notes](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public))
 - **[AI Revenue Tax](https://github.com/jDavidnet/AI-Tax-Revenue-Tax)** — A plan to tax AI, automation and outsourcing with a corporate revenue tax, state by state and then nationally
 - **[dBpoweramp Naming Help](https://github.com/jDavidnet/dBpoweramp-naming-help)** — A guide and tools for dBpoweramp's dynamic naming
