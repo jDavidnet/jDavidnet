@@ -8,7 +8,7 @@ Principal software consultant in San Francisco. I build AI-accelerated engineeri
 - **[Machine Learning Starter Kit](https://github.com/jDavidnet/Machine-Learning-Starter-Kit)** — Resources and guides for getting started with machine learning in Python
 - **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app ([support and release notes](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public))
 
-## Earlier Engineering
+## Legacy Projects
 
 - **[Tapestry](https://github.com/jDavidnet/tapestry)** — Browser history meets Open Graph tags and Pinterest
 - **[video.js Plugins](https://github.com/jDavidnet/video-js-plugins)** — Extra plugins for video.js developers
