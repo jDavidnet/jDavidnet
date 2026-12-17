@@ -2,6 +2,8 @@ Principal software consultant in San Francisco. I build AI-accelerated engineeri
 
 [YouTube](https://www.youtube.com/@AstroAtomica) · [LinkedIn](https://www.linkedin.com/in/jdavid/) · [X](https://x.com/JustinDKruger) · [Medium](https://medium.com/@jdavidnet)
 
+**Current stack:** TypeScript · Effect · Rust · Electron · Capacitor · Godot · Nx
+
 ## Engineering
 
 - **[Agentic Project Template](https://github.com/Astro-Atomica/agentic-project-template)** — A reusable project harness for human-and-agent software work, in any language
