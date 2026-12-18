@@ -14,7 +14,6 @@ Principal software consultant in San Francisco. I build AI-accelerated engineeri
 - **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app ([support and release notes](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public), [merch](https://www.etsy.com/shop/AstroAtomica?section_id=61555897))
 - **Kessel** — Coming soon
 - **Warp Drive** — Coming soon
-- **[Machine Learning Starter Kit](https://github.com/jDavidnet/Machine-Learning-Starter-Kit)** — Resources and guides for getting started with machine learning in Python
 
 ## Legacy Projects
 
