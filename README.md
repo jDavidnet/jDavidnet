@@ -2,7 +2,7 @@ Principal software consultant in San Francisco. I build AI-accelerated engineeri
 
 [YouTube](https://www.youtube.com/@AstroAtomica) · [LinkedIn](https://www.linkedin.com/in/jdavid/) · [X](https://x.com/JustinDKruger) · [Medium](https://medium.com/@jdavidnet)
 
-**Current stack:** TypeScript · Effect · Rust · Electron · Capacitor · Godot · Nx
+**Current stack:** [TypeScript](https://www.typescriptlang.org/) · [Effect](https://effect.website/) · [Rust](https://www.rust-lang.org/) · [Electron](https://www.electronjs.org/) · [Capacitor](https://capacitorjs.com/) · [Godot](https://godotengine.org/) · [Nx](https://nx.dev/)
 
 ## Engineering
 
